@@ -34,3 +34,4 @@ Langkah - langkah menginstal Node JS pada Sistem Operasi Windows adalah sebagai 
 
 ![Node js](https://user-images.githubusercontent.com/62317435/76924408-cab90780-6908-11ea-9b2f-e31385c37017.png)
 ![poto](https://user-images.githubusercontent.com/62317435/76924241-4fefec80-6908-11ea-8127-19c11c4bf578.JPG)
+![npm](https://user-images.githubusercontent.com/62317435/76924658-a4e03280-6909-11ea-8a85-0b5c17b7de6d.JPG)
