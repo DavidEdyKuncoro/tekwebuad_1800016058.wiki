@@ -4,10 +4,6 @@ Nim : 1800016058
 
 Kelas praktikum : E
 
-
-
-
-
 * Ulasan Mengenai Teknologi Node JS
 
 Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbasis web dan ditulis dalam sintaks bahasa pemrograman JavaScript. Bila selama ini kita mengenal JavaScript sebagai bahasa pemrograman yang berjalan di sisi client / browser saja, maka Node.js ada untuk melengkapi peran JavaScript sehingga bisa juga berlaku sebagai bahasa pemrograman yang berjalan di sisi server, seperti halnya PHP, Ruby, Perl, dan sebagainya. Node.js dapat berjalan di sistem operasi Windows, Mac OS X dan Linux tanpa perlu ada perubahan kode program. Node.js memiliki pustaka server HTTP sendiri sehingga memungkinkan untuk menjalankan server web tanpa menggunakan program server web seperti Apache atau Nginx.
@@ -43,5 +39,9 @@ Langkah - langkah menginstal Node JS pada Sistem Operasi Windows adalah sebagai 
 * Cantumkan Hasil Installasi berupa screenshots node js yang kalian install
 
 ![Node js](https://user-images.githubusercontent.com/62317435/76924408-cab90780-6908-11ea-9b2f-e31385c37017.png)
+
+
 ![poto](https://user-images.githubusercontent.com/62317435/76924241-4fefec80-6908-11ea-8127-19c11c4bf578.JPG)
+
+
 ![npm](https://user-images.githubusercontent.com/62317435/76924658-a4e03280-6909-11ea-8a85-0b5c17b7de6d.JPG)
