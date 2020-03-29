@@ -85,6 +85,7 @@ Begini langkahnya :
      Kemudian ubah bagian ini : 
 
    templateUrl: './app.component.html',
+
    styleUrls: ['./app.component.scss']
 
 ![sbelum](https://user-images.githubusercontent.com/62317435/77847537-f204b400-71e7-11ea-8b82-75ad9de1edd0.JPG)
@@ -92,8 +93,13 @@ Begini langkahnya :
      Menjadi : 
 
    templateUrl: './halaman-utama.html',
+
    styleUrls: ['./app.component.scss']
 
    seperti berikut ini : 
 
 ![appts](https://user-images.githubusercontent.com/62317435/77847476-7acf2000-71e7-11ea-9dbe-deb63b836d49.JPG)
+
+4. Maka ketika kita mereload LocalHost:4200, akan otomatis berubah menjadi seperti berikut ini : 
+
+![praktikun](https://user-images.githubusercontent.com/62317435/77847569-45770200-71e8-11ea-83fd-b0307fc6f114.JPG)
