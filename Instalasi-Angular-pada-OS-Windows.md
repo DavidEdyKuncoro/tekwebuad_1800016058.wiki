@@ -32,6 +32,10 @@ Gambar diatas merupakan contoh setalah selesai, menginstall angular.
 
 ![3](https://user-images.githubusercontent.com/62317435/77846982-eb743d80-71e3-11ea-81c6-1c2dec1271ad.jpg)
 
+      Setelah selesai bikin project, maka otomatis akan terbuat folder seperti berikut ini : 
 
+![folder](https://user-images.githubusercontent.com/62317435/77847132-f4194380-71e4-11ea-8328-eef0b8241978.JPG)
 
- 
+      Kemudian masuk kedalam folder tersebut dan lihat apakah isi filenya seperti berikut ini : 
+
+![isi](https://user-images.githubusercontent.com/62317435/77847162-3478c180-71e5-11ea-9278-bd2675e7f048.JPG)
