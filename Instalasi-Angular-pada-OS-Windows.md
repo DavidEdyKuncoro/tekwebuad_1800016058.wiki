@@ -4,7 +4,7 @@ NIM  : 1800016058
 
 Tugas Praktikum Tekweb 2 
 
-Langkah Installasi Angular pada OS Windows :
+* Langkah Installasi Angular pada OS Windows :
 
 1. Pastikan kita sudah menginstal aplikasi node js pada laptop. 
 
@@ -43,3 +43,23 @@ Langkah Installasi Angular pada OS Windows :
 6. Terakhir masuk ke dalam direktori kemudian menjalankan program dengan perintah " ng serve atau ng s " seperti berikut ini : 
 
 ![ng s](https://user-images.githubusercontent.com/62317435/77847240-ac46ec00-71e5-11ea-8548-48dee7547c1c.JPG)
+
+
+* Tugas nomor 3 : Buatlah file baru dengan nama "halaman-utama.html". 
+
+Begini langkahnya : 
+
+1. Pertama buat dulu codingan seperti berikut ini : 
+
+<h1> [Nama Mahasiswa] </h1>
+<h3>[NIM]</h3>
+
+<ul>
+<li><a>Praktikum 3</a></li>
+<li><a>Praktikum 4</a></li>
+..
+[sampai dengan praktikum 10]
+<ul>
+
+![codingan](https://user-images.githubusercontent.com/62317435/77847285-427b1200-71e6-11ea-9042-6c139c857d10.JPG)
+
