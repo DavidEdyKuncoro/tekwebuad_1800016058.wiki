@@ -49,7 +49,7 @@ Tugas Praktikum Tekweb 2
 
 Begini langkahnya : 
 
-1. Pertama buat dulu codingan seperti berikut ini : 
+1. Pertama buat dulu codingan :  
 
 < h1 > [Nama Mahasiswa] < /h1 >
 
@@ -67,6 +67,7 @@ Begini langkahnya :
 
 < ul >
 
+      Seperti berikut ini : 
 
 ![codingan](https://user-images.githubusercontent.com/62317435/77847285-427b1200-71e6-11ea-9042-6c139c857d10.JPG)
 
