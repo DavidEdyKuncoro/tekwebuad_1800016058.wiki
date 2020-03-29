@@ -9,4 +9,9 @@ Langkah Installasi Angular pada OS Windows :
 
 ![Node js](https://user-images.githubusercontent.com/62317435/76924408-cab90780-6908-11ea-9b2f-e31385c37017.png)
 
+2. Kemudian kita cek versi node js dan NPM pada laptop kita seperti berikut ini : 
+
+![npm terbaru](https://user-images.githubusercontent.com/62317435/77844272-94fd0400-71cf-11ea-8b9b-f36bd56b5e44.JPG)
+
+
  
