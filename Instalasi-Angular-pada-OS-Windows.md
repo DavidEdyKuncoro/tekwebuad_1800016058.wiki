@@ -18,7 +18,7 @@ Langkah Installasi Angular pada OS Windows :
 
 ![anglar](https://user-images.githubusercontent.com/62317435/77844339-371cec00-71d0-11ea-956c-8a1fc9d3f8bd.jpg)
 
-Gambar diatas merupakan contoh setalah selesai, menginstall angular. 
+      Gambar diatas merupakan contoh setelah selesai, menginstall angular. 
 
 4. Setelah itu cek versi angular pada laptop anda dengan perintah " ng --version " seperti berikut ini : 
 
@@ -39,3 +39,7 @@ Gambar diatas merupakan contoh setalah selesai, menginstall angular.
       Kemudian masuk kedalam folder tersebut dan lihat apakah isi filenya seperti berikut ini : 
 
 ![isi](https://user-images.githubusercontent.com/62317435/77847162-3478c180-71e5-11ea-9278-bd2675e7f048.JPG)
+
+6. Terakhir masuk ke dalam direktori kemudian menjalankan program dengan perintah " ng serve atau ng s " seperti berikut ini : 
+
+![ng s](https://user-images.githubusercontent.com/62317435/77847240-ac46ec00-71e5-11ea-8548-48dee7547c1c.JPG)
