@@ -1,4 +1,5 @@
 Nama : David Edy Kuncoro
+
 NIM  : 1800016058
 
 Tugas Praktikum Tekweb 2 
@@ -12,6 +13,11 @@ Langkah Installasi Angular pada OS Windows :
 2. Kemudian kita cek versi node js dan NPM pada laptop kita seperti berikut ini : 
 
 ![npm terbaru](https://user-images.githubusercontent.com/62317435/77844272-94fd0400-71cf-11ea-8b9b-f36bd56b5e44.JPG)
+
+3. Setelah itu buka Cmd, lalu ketik " npm install -g @angular/cli " seperti berikut ini : 
+
+![anglar](https://user-images.githubusercontent.com/62317435/77844339-371cec00-71d0-11ea-956c-8a1fc9d3f8bd.jpg)
+
 
 
  
