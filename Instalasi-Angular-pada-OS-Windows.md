@@ -71,3 +71,7 @@ Begini langkahnya :
 
 ![codingan](https://user-images.githubusercontent.com/62317435/77847285-427b1200-71e6-11ea-9042-6c139c857d10.JPG)
 
+
+2. Kemudian buka folder project yang sudah anda bikin tadi. Lalu cari folder src, dan masuk ke folder app seperti berikut ini : 
+
+![app](https://user-images.githubusercontent.com/62317435/77847381-dd73ec00-71e6-11ea-83db-d598bafc5c05.JPG)
