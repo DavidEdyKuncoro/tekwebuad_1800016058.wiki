@@ -71,7 +71,29 @@ Begini langkahnya :
 
 ![codingan](https://user-images.githubusercontent.com/62317435/77847285-427b1200-71e6-11ea-9042-6c139c857d10.JPG)
 
+      Jangan lupa save di folder yang sama, dengan nama halaman-utama.html
+
 
 2. Kemudian buka folder project yang sudah anda bikin tadi. Lalu cari folder src, dan masuk ke folder app seperti berikut ini : 
 
 ![app](https://user-images.githubusercontent.com/62317435/77847381-dd73ec00-71e6-11ea-83db-d598bafc5c05.JPG)
+
+3. Buka app.component.ts dengan text editor yang anda punya, sebagai contoh saya memiliki text editor sublime, jadi saya membukanya di sublime seperti berikut ini : 
+
+![appts](https://user-images.githubusercontent.com/62317435/77847476-7acf2000-71e7-11ea-9dbe-deb63b836d49.JPG)
+
+     Kemudian ubah bagian ini : 
+
+   templateUrl: './app.component.html',
+   styleUrls: ['./app.component.scss']
+
+![sbelum](https://user-images.githubusercontent.com/62317435/77847537-f204b400-71e7-11ea-8b82-75ad9de1edd0.JPG)
+
+     Menjadi : 
+
+   templateUrl: './halaman-utama.html',
+   styleUrls: ['./app.component.scss']
+
+   seperti berikut ini : 
+
+![appts](https://user-images.githubusercontent.com/62317435/77847476-7acf2000-71e7-11ea-9dbe-deb63b836d49.JPG)
