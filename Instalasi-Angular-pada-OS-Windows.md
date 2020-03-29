@@ -51,15 +51,15 @@ Begini langkahnya :
 
 1. Pertama buat dulu codingan seperti berikut ini : 
 
-<h1> [Nama Mahasiswa] </h1>
-<h3>[NIM]</h3>
+< h1 > [Nama Mahasiswa] < /h1 >
+< h3 >[NIM]< /h3 >
 
-<ul>
-<li><a>Praktikum 3</a></li>
-<li><a>Praktikum 4</a></li>
+< ul >
+< li >< a >Praktikum 3< /a >< /li >
+< li >< a >Praktikum 4< /a >< /li >
 ..
 [sampai dengan praktikum 10]
-<ul>
+< ul >
 
 ![codingan](https://user-images.githubusercontent.com/62317435/77847285-427b1200-71e6-11ea-9042-6c139c857d10.JPG)
 
