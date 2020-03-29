@@ -24,5 +24,14 @@ Gambar diatas merupakan contoh setalah selesai, menginstall angular.
 
 ![versi](https://user-images.githubusercontent.com/62317435/77844430-ebb70d80-71d0-11ea-95b2-db62d5c39f03.jpg)
 
+5. kemudian bikin project baru dengan perintah " ng new tekweb1800016058 "
+
+![nomor](https://user-images.githubusercontent.com/62317435/77846903-84568900-71e3-11ea-82f0-b6cdbd1c536f.jpg)
+
+![2](https://user-images.githubusercontent.com/62317435/77846973-dac3c780-71e3-11ea-97f4-9f6ba7bedc83.jpg)
+
+![3](https://user-images.githubusercontent.com/62317435/77846982-eb743d80-71e3-11ea-81c6-1c2dec1271ad.jpg)
+
+
 
  
