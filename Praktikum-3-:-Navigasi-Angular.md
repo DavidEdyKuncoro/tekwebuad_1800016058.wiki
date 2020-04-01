@@ -4,7 +4,7 @@ NIM  : 1800016058
 
 Kelas Praktikum : E
 
-Langkah - Langkah Navigasi Angular : 
+* Langkah - Langkah Navigasi Angular : 
 
 **Pertama : **
 
